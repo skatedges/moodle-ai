@@ -1,7 +1,6 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: 'export',
-  reactStrictMode: true,
-};
+[build]
+  command = "npm run build"
+  publish = ".next"
 
-module.exports = nextConfig;
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
